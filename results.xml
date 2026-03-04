@@ -1,0 +1,10 @@
+<testsuites id="" name="" tests="3" failures="0" skipped="0" errors="0" time="18.835219000000002">
+<testsuite name="reporters.spec.ts" timestamp="2026-02-07T04:47:16.542Z" hostname="chromium" tests="3" failures="0" skipped="0" time="17.193" errors="0">
+<testcase name="logotest" classname="reporters.spec.ts" time="7.742">
+</testcase>
+<testcase name="title test" classname="reporters.spec.ts" time="4.208">
+</testcase>
+<testcase name="search test" classname="reporters.spec.ts" time="5.243">
+</testcase>
+</testsuite>
+</testsuites>
